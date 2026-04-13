@@ -1,6 +1,8 @@
-#  Portfólio de Projetos Java
+# 📚 Portfólio de Projetos
 
-Bem-vindo ao meu portfólio! Aqui você encontrará projetos desenvolvidos por mim utilizando Java. Cada projeto representa um estágio no meu aprendizado e na minha evolução como desenvolvedor backend.
+Bem-vindo ao meu portfólio! Aqui você encontrará projetos desenvolvidos por mim ao longo da minha jornada como desenvolvedor, utilizando diferentes tecnologias como **Java, Dart, Flutter, Node.js e React**.
+
+Cada projeto representa um passo na minha evolução, abordando desde conceitos básicos até aplicações mais completas com arquitetura backend e integração de sistemas.
 
 ---
 
@@ -28,9 +30,44 @@ Sistema RESTful voltado para o gerenciamento de ambiente acadêmico. Permite cad
 
 ---
 
- **Tecnologias utilizadas em ambos os projetos:**
-- Java 17+
-- Maven
-- Boas práticas de organização e versionamento
+##  StockFlix — Sistema de Gestão de Estoque
 
-Fique à vontade para explorar os repositórios e contribuir com ideias, melhorias ou feedbacks!
+Sistema backend completo para gerenciamento de estoque com previsão de demanda baseada em histórico de movimentações. Possui autenticação JWT, controle de acesso, CRUDs completos e alertas de estoque crítico.
+
+ **Minha responsabilidade:** desenvolvimento do backend do sistema
+
+📁 Diretório: `./StockFlix`
+
+---
+
+##  Sistema de Extensão Universitária
+
+Plataforma para gerenciamento e divulgação de atividades de extensão universitária. Permite que alunos registrem presença e acompanhem horas, professores gerenciem atividades e visitantes se inscrevam em projetos.
+
+ **Minha responsabilidade:** desenvolvimento do backend do sistema
+
+📁 Diretório: `./ExtensaoUniversitaria`
+
+---
+
+## 🎓 Aula Dart - Conceitos Básicos
+
+Projeto simples em Dart que demonstra conceitos fundamentais da linguagem, como estruturas de controle, listas, mapas, funções, orientação a objetos, tratamento de exceções e null safety.
+
+📁 Diretório: `./DartBasico`
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* Java (Spring Boot, Swing)
+* Node.js
+* MySQL
+* JWT / Segurança
+* Maven
+
+---
+
+Este repositório representa minha evolução prática como desenvolvedor, unindo teoria e aplicação em projetos reais e acadêmicos.
+
+
