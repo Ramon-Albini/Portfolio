@@ -36,7 +36,7 @@ Sistema backend completo para gerenciamento de estoque com previsão de demanda 
 
  **Minha responsabilidade:** desenvolvimento do backend do sistema
 
-📁 Diretório: `./StockFlix`
+📁 Diretório: [`./StockFlix`](https://github.com/omourilo/StockFlix)
 
 ---
 
@@ -46,21 +46,23 @@ Plataforma para gerenciamento e divulgação de atividades de extensão universi
 
  **Minha responsabilidade:** desenvolvimento do backend do sistema
 
-📁 Diretório: `./ExtensaoUniversitaria`
+📁 Diretório: [`./ExtensaoUniversitaria`](https://github.com/sabine-cassol/ProjetoExtensao)
 
 ---
 
-## 🎓 Aula Dart - Conceitos Básicos
+## 🎓 **Portfolio de Programacao Mobile - FLUTTER**
 
-Projeto simples em Dart que demonstra conceitos fundamentais da linguagem, como estruturas de controle, listas, mapas, funções, orientação a objetos, tratamento de exceções e null safety.
+Este repositório contém diferentes projetos desenvolvidos com o objetivo de praticar conceitos de programação em Dart e Flutter, abordando desde lógica básica até construção de interfaces.
 
-📁 Diretório: `./DartBasico`
+📁 Diretório: [`./portfolioProgramacaoMobile-2026`](https://github.com/Ramon-Albini/portfolioProgramacaoMobile-2026)
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 
 * Java (Spring Boot, Swing)
+* Dart
+* Flutter
 * Node.js
 * MySQL
 * JWT / Segurança
