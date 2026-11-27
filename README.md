@@ -10,7 +10,7 @@ Cada projeto representa um passo na minha evolução, abordando desde conceitos 
 
 Uma calculadora simples com interface gráfica feita em Java Swing. O projeto permite realizar operações matemáticas básicas — adição, subtração, multiplicação e divisão — com uma interface intuitiva, ideal para exercitar lógica e estruturação de código com interfaces desktop.
 
-📁 Diretório: [`./calculadora`](./calculadora)
+📁 Diretório: [`./calculator`](./calculadora)
 
 ---
 
